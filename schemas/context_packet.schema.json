@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Packet",
+  "type": "object",
+  "required": ["run_id", "bundle_id", "documents_found", "missing_documents", "documents", "status"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "bundle_id": {"type": "string"},
+    "bundle_path": {"type": "string"},
+    "created_at": {"type": "string"},
+    "documents_found": {"type": "array", "items": {"type": "string"}},
+    "missing_documents": {"type": "array", "items": {"type": "string"}},
+    "documents": {"type": "array"},
+    "status": {"type": "string", "enum": ["ready", "incomplete"]}
+  }
+}

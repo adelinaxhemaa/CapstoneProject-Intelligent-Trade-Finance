@@ -1,0 +1,21 @@
+bundle_id: sample_bundle_001
+bundle_name: Sample Trade Finance Bundle 001
+created_for: Capstone Project Intelligent Trade Finance
+version: 1.0
+
+documents:
+  - type: letter_of_credit
+    file: lc.pdf
+    required: true
+  - type: commercial_invoice
+    file: invoice.pdf
+    required: true
+  - type: bill_of_lading
+    file: bill_of_lading.pdf
+    required: true
+  - type: packing_list
+    file: packing_list.pdf
+    required: true
+  - type: certificate_of_origin
+    file: certificate_origin.pdf
+    required: true
