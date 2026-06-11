@@ -1,1 +1,10 @@
-PyYAML==6.0.2
+# Trade Finance AI pipeline - Python dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Versions are pinned to what we tested with. If a wheel isn't available
+# for your Python version, loosen the "==" to ">=" for that line.
+
+pymupdf==1.27.2.3      # PDF parsing (imported as "fitz")  -> parsers/pdf_parser.py
+pydantic==2.13.4       # data models / contracts           -> schemas/models.py
+openai==2.41.1         # optional LLM extraction fallback   -> agents/llm_extractor.py
+python-dotenv==1.2.2   # loads the .env file (API key etc.) -> agents/llm_extractor.py

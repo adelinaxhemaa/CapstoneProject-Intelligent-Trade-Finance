@@ -1,0 +1,382 @@
+[
+  {
+    "filename": "lc.pdf",
+    "doc_type": "letter_of_credit",
+    "fields": [
+      {
+        "field": "applicant",
+        "value": "Global Imports Ltd, Berlin",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      },
+      {
+        "field": "beneficiary",
+        "value": "Asia Textiles Co, Shanghai",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      },
+      {
+        "field": "amount",
+        "value": "50,000.00",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      },
+      {
+        "field": "currency",
+        "value": "USD",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      },
+      {
+        "field": "latest_shipment_date",
+        "value": "30 June 2024",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      },
+      {
+        "field": "invoice_number",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "lc.pdf",
+        "page": null
+      },
+      {
+        "field": "bill_of_lading_number",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "lc.pdf",
+        "page": null
+      },
+      {
+        "field": "port_of_loading",
+        "value": "Shanghai",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      },
+      {
+        "field": "port_of_discharge",
+        "value": "Hamburg",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      },
+      {
+        "field": "goods_description",
+        "value": "1000 units cotton fabric rolls",
+        "confidence": 0.95,
+        "source_file": "lc.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "filename": "invoice.pdf",
+    "doc_type": "commercial_invoice",
+    "fields": [
+      {
+        "field": "applicant",
+        "value": "Global Imports Ltd, Berlin",
+        "confidence": 0.95,
+        "source_file": "invoice.pdf",
+        "page": 1
+      },
+      {
+        "field": "beneficiary",
+        "value": "Asia Textiles Co, Shanghai",
+        "confidence": 0.95,
+        "source_file": "invoice.pdf",
+        "page": 1
+      },
+      {
+        "field": "amount",
+        "value": "50,000.00",
+        "confidence": 0.95,
+        "source_file": "invoice.pdf",
+        "page": 1
+      },
+      {
+        "field": "currency",
+        "value": "USD",
+        "confidence": 0.95,
+        "source_file": "invoice.pdf",
+        "page": 1
+      },
+      {
+        "field": "latest_shipment_date",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "invoice.pdf",
+        "page": null
+      },
+      {
+        "field": "invoice_number",
+        "value": "INV-7741",
+        "confidence": 0.95,
+        "source_file": "invoice.pdf",
+        "page": 1
+      },
+      {
+        "field": "bill_of_lading_number",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "invoice.pdf",
+        "page": null
+      },
+      {
+        "field": "port_of_loading",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "invoice.pdf",
+        "page": null
+      },
+      {
+        "field": "port_of_discharge",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "invoice.pdf",
+        "page": null
+      },
+      {
+        "field": "goods_description",
+        "value": "1000 units cotton fabric rolls",
+        "confidence": 0.95,
+        "source_file": "invoice.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "filename": "bill_of_lading.pdf",
+    "doc_type": "bill_of_lading",
+    "fields": [
+      {
+        "field": "applicant",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "bill_of_lading.pdf",
+        "page": null
+      },
+      {
+        "field": "beneficiary",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "bill_of_lading.pdf",
+        "page": null
+      },
+      {
+        "field": "amount",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "bill_of_lading.pdf",
+        "page": null
+      },
+      {
+        "field": "currency",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "bill_of_lading.pdf",
+        "page": null
+      },
+      {
+        "field": "latest_shipment_date",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "bill_of_lading.pdf",
+        "page": null
+      },
+      {
+        "field": "invoice_number",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "bill_of_lading.pdf",
+        "page": null
+      },
+      {
+        "field": "bill_of_lading_number",
+        "value": "BL-556677",
+        "confidence": 0.95,
+        "source_file": "bill_of_lading.pdf",
+        "page": 1
+      },
+      {
+        "field": "port_of_loading",
+        "value": "Shanghai",
+        "confidence": 0.95,
+        "source_file": "bill_of_lading.pdf",
+        "page": 1
+      },
+      {
+        "field": "port_of_discharge",
+        "value": "Hamburg",
+        "confidence": 0.95,
+        "source_file": "bill_of_lading.pdf",
+        "page": 1
+      },
+      {
+        "field": "goods_description",
+        "value": "1000 units cotton fabric rolls",
+        "confidence": 0.95,
+        "source_file": "bill_of_lading.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "filename": "packing_list.pdf",
+    "doc_type": "packing_list",
+    "fields": [
+      {
+        "field": "applicant",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "beneficiary",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "amount",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "currency",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "latest_shipment_date",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "invoice_number",
+        "value": "INV-7741",
+        "confidence": 0.95,
+        "source_file": "packing_list.pdf",
+        "page": 1
+      },
+      {
+        "field": "bill_of_lading_number",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "port_of_loading",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "port_of_discharge",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "packing_list.pdf",
+        "page": null
+      },
+      {
+        "field": "goods_description",
+        "value": "1000 units cotton fabric rolls",
+        "confidence": 0.95,
+        "source_file": "packing_list.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "filename": "certificate_origin.pdf",
+    "doc_type": "certificate_origin",
+    "fields": [
+      {
+        "field": "applicant",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "beneficiary",
+        "value": "Asia Textiles Co, Shanghai",
+        "confidence": 0.95,
+        "source_file": "certificate_origin.pdf",
+        "page": 1
+      },
+      {
+        "field": "amount",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "currency",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "latest_shipment_date",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "invoice_number",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "bill_of_lading_number",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "port_of_loading",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "port_of_discharge",
+        "value": null,
+        "confidence": 0.0,
+        "source_file": "certificate_origin.pdf",
+        "page": null
+      },
+      {
+        "field": "goods_description",
+        "value": "1000 units cotton fabric rolls",
+        "confidence": 0.95,
+        "source_file": "certificate_origin.pdf",
+        "page": 1
+      }
+    ]
+  }
+]

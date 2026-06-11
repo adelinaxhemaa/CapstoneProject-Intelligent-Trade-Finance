@@ -1,0 +1,52 @@
+[
+  {
+    "filename": "lc.pdf",
+    "doc_type": "unknown",
+    "pages": [
+      {
+        "page_number": 1,
+        "text": "IRREVOCABLE DOCUMENTARY CREDIT\nLetter of Credit\nL/C No: LC-2024-0098\nApplicant: Global Imports Ltd, Berlin\nBeneficiary: Asia Textiles Co, Shanghai\nAmount: USD 50,000.00\nCurrency: USD\nLatest Shipment Date: 30 June 2024\nPort of Loading: Shanghai\nPort of Discharge: Hamburg\nDescription of Goods: 1000 units cotton fabric rolls\n"
+      }
+    ]
+  },
+  {
+    "filename": "invoice.pdf",
+    "doc_type": "unknown",
+    "pages": [
+      {
+        "page_number": 1,
+        "text": "COMMERCIAL INVOICE\nInvoice No: INV-7741\nBeneficiary: Asia Textiles Co, Shanghai\nApplicant: Global Imports Ltd, Berlin\nAmount: USD 50,000.00\nCurrency: USD\nDescription of Goods: 1000 units cotton fabric rolls\n"
+      }
+    ]
+  },
+  {
+    "filename": "bill_of_lading.pdf",
+    "doc_type": "unknown",
+    "pages": [
+      {
+        "page_number": 1,
+        "text": "BILL OF LADING\nB/L No: BL-556677\nShipped on board\nPort of Loading: Shanghai\nPort of Discharge: Hamburg\nDescription of Goods: 1000 units cotton fabric rolls\n"
+      }
+    ]
+  },
+  {
+    "filename": "packing_list.pdf",
+    "doc_type": "unknown",
+    "pages": [
+      {
+        "page_number": 1,
+        "text": "PACKING LIST\nInvoice No: INV-7741\nDescription of Goods: 1000 units cotton fabric rolls\nNet Weight: 1200 kg\nGross Weight: 1300 kg\n"
+      }
+    ]
+  },
+  {
+    "filename": "certificate_origin.pdf",
+    "doc_type": "unknown",
+    "pages": [
+      {
+        "page_number": 1,
+        "text": "CERTIFICATE OF ORIGIN\nCountry of Origin: China\nBeneficiary: Asia Textiles Co, Shanghai\nDescription of Goods: 1000 units cotton fabric rolls\n"
+      }
+    ]
+  }
+]
