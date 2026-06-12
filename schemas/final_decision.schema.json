@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Final Decision",
+  "type": "object",
+  "required": [
+    "decision",
+    "reason",
+    "generated_at"
+  ],
+  "properties": {
+    "decision": {
+      "type": "string",
+      "enum": [
+        "honour",
+        "refuse",
+        "escalate"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "matches": [
+    "amount matches between letter_of_credit and commercial_invoice",
+    "currency matches between letter_of_credit and commercial_invoice",
+    "beneficiary matches between letter_of_credit and commercial_invoice",
+    "applicant matches between letter_of_credit and commercial_invoice",
+    "port_of_loading matches between letter_of_credit and bill_of_lading",
+    "port_of_discharge matches between letter_of_credit and bill_of_lading",
+    "goods_description matches between letter_of_credit and commercial_invoice",
+    "goods_description matches between letter_of_credit and bill_of_lading"
+  ],
+  "mismatches": []
+}

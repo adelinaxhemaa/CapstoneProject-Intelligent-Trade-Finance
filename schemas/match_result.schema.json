@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Match Result",
+  "type": "object",
+  "required": ["matches", "mismatches"],
+  "properties": {
+    "matches": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "mismatches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field", "expected", "actual"],
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "expected": {},
+          "actual": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Metrics",
+  "type": "object",
+  "required": [
+    "documents_processed",
+    "fields_extracted",
+    "missing_fields",
+    "discrepancies_found",
+    "processing_time_seconds"
+  ],
+  "properties": {
+    "documents_processed": {
+      "type": "integer"
+    },
+    "fields_extracted": {
+      "type": "integer"
+    },
+    "missing_fields": {
+      "type": "integer"
+    },
+    "discrepancies_found": {
+      "type": "integer"
+    },
+    "processing_time_seconds": {
+      "type": "number"
+    }
+  }
+}
