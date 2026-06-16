@@ -1,0 +1,61 @@
+{
+  "lc.pdf": {
+    "lc_number": "LC-2024-200044",
+    "issue_date": "2024-05-10",
+    "expiry_date": "2024-08-01",
+    "expiry_place": "AT COUNTERS OF ISSUING BANK",
+    "applicant": "Meridian Procurement LLC",
+    "beneficiary": "Hanseatic Exports GmbH",
+    "currency": "EUR",
+    "amount": "75,000.00",
+    "tolerance_pct": "0",
+    "latest_shipment_date": "2024-07-01",
+    "presentation_period_days": "21",
+    "partial_shipment": "PROHIBITED",
+    "transhipment": "PROHIBITED",
+    "port_of_loading": "Hamburg",
+    "port_of_discharge": "Felixstowe",
+    "goods_description": "200 units industrial gearboxes type GX-9",
+    "incoterms": "CIF New York"
+  },
+  "invoice.pdf": {
+    "invoice_number": "INV-3320",
+    "invoice_date": "2024-06-18",
+    "beneficiary": "Hanseatic Exports GmbH",
+    "applicant": "Meridian Procurement LLC",
+    "currency": "EUR",
+    "amount": "75,000.00",
+    "goods_description": "200 units industrial gearboxes type GX-9",
+    "quantity": "200",
+    "unit_price": "375.00"
+  },
+  "bl.pdf": {
+    "bl_number": "BL-77810",
+    "onboard_date": "2024-06-22",
+    "shipper": "Hanseatic Exports GmbH",
+    "consignee": "Meridian Procurement LLC",
+    "vessel": "MV Hamburg Express",
+    "flag_state": "Germany",
+    "port_of_loading": "Hamburg",
+    "port_of_discharge": "Felixstowe",
+    "goods_description": "200 units industrial gearboxes type GX-9",
+    "quantity": "200",
+    "partial_shipment_indicator": "NO",
+    "transhipment_indicator": "NO"
+  },
+  "packing_list.pdf": {
+    "pl_number": "PL-4400",
+    "total_packages": "20",
+    "quantity": "200",
+    "goods_description": "200 units industrial gearboxes type GX-9",
+    "gross_weight": "8000 KG",
+    "net_weight": "7400 KG"
+  },
+  "coo.pdf": {
+    "coo_number": "CO-8842",
+    "origin_country": "Germany",
+    "exporter": "Hanseatic Exports GmbH",
+    "consignee": "Meridian Procurement LLC",
+    "goods_description": "200 units industrial gearboxes type GX-9"
+  }
+}

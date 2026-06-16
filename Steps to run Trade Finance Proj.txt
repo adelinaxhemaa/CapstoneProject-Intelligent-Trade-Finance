@@ -1,0 +1,9 @@
+python -m venv venv
+python -m pip install -r requirements.txt
+python data/generate_bundles.py
+python run_demo.py
+
+python run_demo.py --bundle 06_sanctions_vessel_flag
+python run_demo.py --list
+python -m pip install streamlit
+py -m streamlit run app/streamlit_app.py

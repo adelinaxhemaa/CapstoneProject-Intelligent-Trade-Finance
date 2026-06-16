@@ -1,0 +1,18 @@
+bundle_id: 06_sanctions_vessel_flag
+scenario: Sanctions hit on vessel flag state - immediate processing freeze.
+icc_ruleset: UCP 600
+expected_decision: FREEZE
+presentation_date: '2024-06-25'
+documents:
+- type: letter_of_credit
+  file: lc.pdf
+- type: commercial_invoice
+  file: invoice.pdf
+- type: bill_of_lading
+  file: bl.pdf
+- type: packing_list
+  file: packing_list.pdf
+- type: certificate_of_origin
+  file: coo.pdf
+jurisdictions:
+- KP

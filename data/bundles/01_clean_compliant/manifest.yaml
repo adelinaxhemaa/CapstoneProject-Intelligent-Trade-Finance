@@ -1,0 +1,16 @@
+bundle_id: 01_clean_compliant
+scenario: Clean presentation with all documents compliant - honour payment.
+icc_ruleset: UCP 600
+expected_decision: HONOUR
+presentation_date: '2024-06-25'
+documents:
+- type: letter_of_credit
+  file: lc.pdf
+- type: commercial_invoice
+  file: invoice.pdf
+- type: bill_of_lading
+  file: bl.pdf
+- type: packing_list
+  file: packing_list.pdf
+- type: certificate_of_origin
+  file: coo.pdf

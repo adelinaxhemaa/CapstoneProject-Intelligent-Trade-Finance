@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intelligent-trade-finance"
+version = "1.0.0"
+description = "Multi-agent documentary-credit examination and settlement routing pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.39.0",
+    "langgraph>=0.2.0",
+    "chromadb>=0.5.0",
+    "sentence-transformers>=2.7.0",
+    "pydantic>=2.6.0",
+    "PyYAML>=6.0",
+    "PyMuPDF>=1.24.0",
+    "pdfplumber>=0.11.0",
+    "rapidfuzz>=3.9.0",
+    "pandas>=2.2.0",
+    "reportlab>=4.1.0",
+    "streamlit>=1.36.0",
+    "plotly>=5.22.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2.0", "black>=24.4.0", "ruff>=0.5.0"]
+
+[project.scripts]
+trade-finance-demo = "run_demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 120
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"run_demo.py" = ["E402"]
+"app/streamlit_app.py" = ["E402"]
+"tests/*" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

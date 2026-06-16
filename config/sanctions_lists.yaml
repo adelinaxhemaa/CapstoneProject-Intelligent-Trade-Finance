@@ -1,0 +1,73 @@
+version: "consolidated-synthetic-2024"
+disclaimer: "Synthetic demonstration lists only. Not real OFAC/EU/UN data."
+
+sanctioned_entities:
+  - name: "Bratva Shipping LLC"
+    type: entity
+    program: "OFAC-SDN"
+    aliases: ["Bratva Maritime", "Bratva Shipping"]
+  - name: "Volkov Holdings"
+    type: entity
+    program: "EU-CFSP"
+    aliases: ["Volkov Group"]
+  - name: "Dimitri Sokolov"
+    type: individual
+    program: "OFAC-SDN"
+    aliases: ["D. Sokolov"]
+
+sanctioned_vessels:
+  - name: "MV Northern Star"
+    imo: "9342111"
+    program: "OFAC-SDN"
+  - name: "MV Red Horizon"
+    imo: "9001234"
+    program: "UN-1718"
+
+embargoed_countries:
+  - code: KP
+    name: "North Korea"
+    program: "UN/OFAC comprehensive"
+  - code: IR
+    name: "Iran"
+    program: "OFAC comprehensive"
+  - code: SY
+    name: "Syria"
+    program: "EU/OFAC"
+  - code: CU
+    name: "Cuba"
+    program: "OFAC"
+
+high_risk_flag_states:
+  - code: KP
+    name: "North Korea"
+  - code: IR
+    name: "Iran"
+  - code: SY
+    name: "Syria"
+
+country_risk_tiers:
+  KP: 5
+  IR: 5
+  SY: 5
+  CU: 4
+  RU: 4
+  CN: 3
+  IN: 2
+  AE: 2
+  DE: 1
+  US: 1
+  GB: 1
+  NL: 1
+  SG: 1
+
+pep_list:
+  - name: "Marcus Webb"
+    role: "Former minister"
+    country: GB
+
+dual_use_keywords:
+  - "centrifuge"
+  - "gyroscope"
+  - "maraging steel"
+  - "uranium"
+  - "night vision"

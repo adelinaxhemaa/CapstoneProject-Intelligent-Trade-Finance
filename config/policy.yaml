@@ -1,0 +1,46 @@
+version: "1.0"
+issuer: "Intelligent Trade Finance"
+
+tolerances:
+  amount_tolerance_pct: 0.0
+  quantity_tolerance_pct: 5.0
+  default_credit_tolerance_pct: 0.0
+
+presentation:
+  ucp_default_presentation_period_days: 21
+  enforce_presentation_period: true
+
+matching:
+  name_auto_accept_ratio: 95
+  name_minor_ratio: 82
+  description_auto_accept_ratio: 90
+  description_minor_ratio: 70
+
+extraction:
+  manual_review_confidence: 0.75
+  reject_confidence: 0.40
+
+severity_weights:
+  CRITICAL: 100
+  MAJOR: 50
+  MINOR: 10
+  INFO: 1
+
+decision:
+  freeze_on_sanctions_hit: true
+  refuse_on_major_discrepancy: true
+  review_on_minor_discrepancy: true
+  review_on_low_confidence: true
+  allow_minor_waiver: false
+
+privacy:
+  redact_party_addresses_in_logs: false
+  mask_account_numbers: true
+
+routing:
+  high_risk_jurisdictions:
+    - IR
+    - KP
+    - SY
+    - CU
+  escalation_email: "trade.ops@example-bank.test"

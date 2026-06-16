@@ -1,0 +1,61 @@
+{
+  "lc.pdf": {
+    "lc_number": "LC-2024-100001",
+    "issue_date": "2024-05-01",
+    "expiry_date": "2024-07-15",
+    "expiry_place": "AT COUNTERS OF ISSUING BANK",
+    "applicant": "Apex Imports Inc",
+    "beneficiary": "Globex Trading Company Limited",
+    "currency": "USD",
+    "amount": "100,000.00",
+    "tolerance_pct": "0",
+    "latest_shipment_date": "2024-06-20",
+    "presentation_period_days": "21",
+    "partial_shipment": "PROHIBITED",
+    "transhipment": "PROHIBITED",
+    "port_of_loading": "Rotterdam",
+    "port_of_discharge": "New York",
+    "goods_description": "500 units stainless steel pumps model SP-200",
+    "incoterms": "CIF New York"
+  },
+  "invoice.pdf": {
+    "invoice_number": "INV-7781",
+    "invoice_date": "2024-06-05",
+    "beneficiary": "Globex Trading Company Limited",
+    "applicant": "Apex Imports Inc",
+    "currency": "USD",
+    "amount": "100,000.00",
+    "goods_description": "500 units stainless steel pumps model SP-200",
+    "quantity": "500",
+    "unit_price": "200.00"
+  },
+  "bl.pdf": {
+    "bl_number": "BL-55231",
+    "onboard_date": "2024-06-10",
+    "shipper": "Globex Trading Company Limited",
+    "consignee": "Apex Imports Inc",
+    "vessel": "MV Blue Marlin",
+    "flag_state": "Netherlands",
+    "port_of_loading": "Rotterdam",
+    "port_of_discharge": "New York",
+    "goods_description": "500 units stainless steel pumps model SP-200",
+    "quantity": "500",
+    "partial_shipment_indicator": "YES",
+    "transhipment_indicator": "NO"
+  },
+  "packing_list.pdf": {
+    "pl_number": "PL-9911",
+    "total_packages": "50",
+    "quantity": "500",
+    "goods_description": "500 units stainless steel pumps model SP-200",
+    "gross_weight": "12000 KG",
+    "net_weight": "11000 KG"
+  },
+  "coo.pdf": {
+    "coo_number": "CO-3321",
+    "origin_country": "Netherlands",
+    "exporter": "Globex Trading Company Limited",
+    "consignee": "Apex Imports Inc",
+    "goods_description": "500 units stainless steel pumps model SP-200"
+  }
+}

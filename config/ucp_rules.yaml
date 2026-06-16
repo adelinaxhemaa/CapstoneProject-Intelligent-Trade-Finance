@@ -1,0 +1,72 @@
+version: "UCP 600 / eUCP 2.1 (simplified ruleset)"
+
+rules:
+  - id: UCP14C
+    article: "14(c)"
+    title: "Presentation period"
+    text: >
+      A presentation including one or more original transport documents must be made
+      by or on behalf of the beneficiary not later than 21 calendar days after the date
+      of shipment, but in any event not later than the expiry date of the credit.
+    check: presentation_period
+
+  - id: UCP6E
+    article: "6(e)"
+    title: "Expiry and place for presentation"
+    text: >
+      A credit must state an expiry date for presentation. Presentation must be made on
+      or before the expiry date. Documents presented after the expiry date constitute a
+      discrepancy.
+    check: expiry_date
+
+  - id: UCP31
+    article: "31"
+    title: "Partial drawings or shipments"
+    text: >
+      Partial drawings or shipments are allowed unless the credit states otherwise. Where
+      the credit prohibits partial shipment, evidence of partial shipment is a discrepancy.
+    check: partial_shipment
+
+  - id: UCP19_20
+    article: "19/20"
+    title: "Transhipment"
+    text: >
+      Transhipment is the unloading and reloading from one means of conveyance to another
+      during carriage. Where the credit prohibits transhipment, evidence of transhipment is
+      a discrepancy unless permitted by the relevant transport article.
+    check: transhipment
+
+  - id: UCP18
+    article: "18"
+    title: "Commercial invoice"
+    text: >
+      The commercial invoice must appear to have been issued by the beneficiary, be made out
+      in the name of the applicant, and be in the same currency as the credit. The amount must
+      not exceed the amount permitted by the credit.
+    check: invoice_amount
+
+  - id: UCP14D
+    article: "14(d)"
+    title: "Data consistency"
+    text: >
+      Data in a document need not be identical to, but must not conflict with, data in that
+      document, any other stipulated document, or the credit.
+    check: cross_document_consistency
+
+  - id: UCP14J
+    article: "14(j)"
+    title: "Description of goods"
+    text: >
+      The description of the goods in the commercial invoice must correspond with that in the
+      credit. In all other documents goods may be described in general terms not conflicting
+      with the description in the credit.
+    check: goods_description
+
+  - id: UCP30B
+    article: "30(b)"
+    title: "Tolerance in amount and quantity"
+    text: >
+      A tolerance not exceeding 5 percent more or 5 percent less than the quantity of goods is
+      allowed provided the credit does not state the quantity as a stipulated number. Amount
+      tolerance applies only where expressly permitted by the credit.
+    check: quantity_tolerance

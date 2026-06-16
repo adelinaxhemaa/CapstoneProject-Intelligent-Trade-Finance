@@ -1,0 +1,16 @@
+bundle_id: 07_late_presentation
+scenario: Late presentation (21-day rule breach) - issue refusal advice.
+icc_ruleset: UCP 600
+expected_decision: REFUSE
+presentation_date: '2024-07-05'
+documents:
+- type: letter_of_credit
+  file: lc.pdf
+- type: commercial_invoice
+  file: invoice.pdf
+- type: bill_of_lading
+  file: bl.pdf
+- type: packing_list
+  file: packing_list.pdf
+- type: certificate_of_origin
+  file: coo.pdf
